@@ -1,0 +1,96 @@
+{
+  "resume": {
+    "meta": {
+      "templateName": "王昌翔-现代简约",
+      "version": "1.0.0",
+      "createdAt": "2026-03-18"
+    },
+    "basic": {
+      "name": "王昌翔"
+    },
+    "contact": {
+      "phone": "15395917606",
+      "email": "2332876536@qq.com",
+      "github": {
+        "url": "https://github.com/ZheYi101",
+        "description": "https://github.com/ZheYi101"
+      },
+      "blog": {
+        "url": "https://zheyi.in",
+        "description": "https://zheyi.in"
+      }
+    },
+    "position": "AI Agent 数据工程师",
+    "summary": "熟练掌握 Vue3 生态，能独立完成复杂需求迭代与线上排障。具备使用 Dify 等 AI 工具构建自动化工作流、辅助研发与问题排查的实践经验。",
+    "education": [
+      {
+        "school": "浙江工业大学",
+        "degree": "本科",
+        "major": "软件工程",
+        "startDate": "2024.09",
+        "endDate": "2028.06"
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "name": "微精弘",
+        "role": "核心前端开发",
+        "description": [
+          "基于 Taro + Vue3 构建综合性校园服务小程序，面向全校师生，月活跃用户约 5000。",
+          "累计提交 96 次 Commit、13 次 PR，贡献 1w+ 行代码，持续参与需求迭代与线上稳定性维护。",
+          "基于 Pinia 与 SCSS 变量实现全局主题色与暗黑模式切换，保障多页面与多组件下的视觉一致性。",
+          "负责校车时刻/路线模块从 0 到 1 开发，完成复杂数据映射、时间状态判定与 UI 适配。",
+          "持续排查并修复线上业务逻辑问题，提升版本发布质量与用户使用稳定性。"
+        ],
+        "technologies": [
+          "Taro",
+          "Vue3",
+          "TypeScript",
+          "Pinia",
+          "vue-query",
+          "VueUse",
+          "SCSS",
+          "Vite"
+        ]
+      },
+      {
+        "name": "微精弘用户反馈智能化处理工作流",
+        "role": "独立开发",
+        "description": [
+          "基于 Dify 编排自动化工作流，清洗并提炼小程序真实用户反馈，提取设备特征与技术关键词。",
+          "抽取前端核心业务代码构建向量知识库，实现 Bug 相关代码片段的精准检索与定位。",
+          "多节点串联大语言模型进行工程逻辑推演，全自动输出包含代码精确定位、根因分析等的分析报告。"
+        ],
+        "technologies": ["Dify", "RAG", "LLM"]
+      }
+    ],
+    "skills": {
+      "categories": [
+        {
+          "name": "前端框架与工程化",
+          "items": [
+            "Vue3",
+            "TypeScript",
+            "Taro",
+            "Nuxt",
+            "SCSS",
+            "Vite",
+            "Pinia",
+            "vue-query",
+            "VueUse",
+            "ECharts"
+          ]
+        },
+        {
+          "name": "AI / Agent 相关",
+          "items": ["Dify", "LLM Workflow", "RAG", "Prompt 编写与优化", "Agent 助力前端研发"]
+        },
+        {
+          "name": "开发规范与协作",
+          "items": ["ESLint", "CSpell", "lint-staged", "simple-git-hooks", "Git", "pnpm"]
+        }
+      ]
+    }
+  }
+}

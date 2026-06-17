@@ -1,0 +1,417 @@
+// 水墨风简历模板样式
+$ink-primary: #4a2c2c; // 深褐色/水墨色
+$ink-secondary: #6b4a4a; // 浅褐色
+$ink-accent: #ddc3a5; // 米色/宣纸色
+$ink-light: #f5ebe0; // 浅米色背景
+$text-dark: #2c1810;
+$text-gray: #5a4a3a;
+
+.inkTemplate {
+  width: 794px;
+  min-height: 1123px;
+  background: #faf8f5;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'SimSun', 'STSong', serif;
+  position: relative;
+
+  // 水墨纹理背景
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background:
+      radial-gradient(circle at 20% 30%, rgba(220, 195, 165, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 80% 70%, rgba(74, 44, 44, 0.05) 0%, transparent 50%);
+    pointer-events: none;
+  }
+}
+
+.resumeContainer {
+  width: 100%;
+  min-height: 1123px;
+  padding: 48px 40px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+}
+
+// 头部区域
+.header {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 3px solid $ink-primary;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 120px;
+    height: 3px;
+    background: $ink-accent;
+  }
+}
+
+.photoSection {
+  flex-shrink: 0;
+}
+
+.photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid $ink-primary;
+  box-shadow: 0 4px 12px rgba(74, 44, 44, 0.2);
+}
+
+.headerInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nameSection {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 4px;
+}
+
+.name {
+  font-size: 32px;
+  font-weight: 700;
+  color: $ink-primary;
+  letter-spacing: 2px;
+}
+
+.position {
+  font-size: 16px;
+  color: $ink-secondary;
+  padding: 4px 12px;
+  background: $ink-light;
+  border-radius: 4px;
+  border-left: 3px solid $ink-primary;
+}
+
+.contactInfo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 24px;
+  color: $text-gray;
+  font-size: 13px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  &::before {
+    content: '●';
+    color: $ink-primary;
+    font-size: 8px;
+  }
+}
+
+.summary {
+  margin-top: 8px;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, $ink-light 0%, rgba(245, 235, 224, 0.5) 100%);
+  border-left: 4px solid $ink-accent;
+  border-radius: 4px;
+  color: $text-gray;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+// 主体内容区域
+.contentGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+// 节标题
+.section {
+  margin-bottom: 24px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.sectionTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  background: $ink-primary;
+  padding: 10px 16px;
+  margin-bottom: 16px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(74, 44, 44, 0.15);
+
+  &::after {
+    content: '';
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 2px;
+    background: $ink-accent;
+  }
+}
+
+// 技能部分
+.skillsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.skillItem {
+  padding-left: 16px;
+  color: $text-gray;
+  font-size: 13px;
+  line-height: 1.8;
+  position: relative;
+
+  &::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: $ink-primary;
+    font-weight: 700;
+  }
+}
+
+.skillCategory {
+  font-weight: 600;
+  color: $text-dark;
+  margin-bottom: 4px;
+}
+
+.skillItems {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.skillTag {
+  padding: 4px 10px;
+  background: $ink-light;
+  color: $ink-secondary;
+  font-size: 12px;
+  border-radius: 12px;
+  border: 1px solid $ink-accent;
+}
+
+// 经历部分
+.itemBlock {
+  margin-bottom: 20px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed $ink-accent;
+}
+
+.itemInfo {
+  flex: 1;
+  min-width: 0;
+  padding-right: 8px;
+}
+
+.itemTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: $ink-primary;
+  letter-spacing: 0.5px;
+  word-break: break-word;
+}
+
+.itemSubtitle {
+  font-size: 13px;
+  color: $ink-secondary;
+  margin-top: 2px;
+}
+
+.itemDate {
+  font-size: 12px;
+  color: $text-gray;
+  white-space: nowrap;
+  font-style: italic;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+.itemContent {
+  margin-top: 10px;
+  color: $text-gray;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.descriptionList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.descriptionItem {
+  padding-left: 16px;
+  margin-bottom: 6px;
+  position: relative;
+  color: $text-gray;
+  font-size: 13px;
+  line-height: 1.7;
+
+  &::before {
+    content: '◆';
+    position: absolute;
+    left: 0;
+    color: $ink-primary;
+    font-size: 10px;
+  }
+}
+
+// 技术标签
+.techTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.techTag {
+  padding: 3px 10px;
+  background: linear-gradient(135deg, $ink-light 0%, rgba(245, 235, 224, 0.6) 100%);
+  color: $ink-secondary;
+  font-size: 11px;
+  border-radius: 10px;
+  border: 1px solid $ink-accent;
+  font-weight: 500;
+}
+
+// 教育背景
+.educationItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+  padding-right: 8px;
+}
+
+.schoolName {
+  font-size: 14px;
+  font-weight: 700;
+  color: $ink-primary;
+  word-break: break-word;
+}
+
+.degree {
+  font-size: 13px;
+  color: $ink-secondary;
+  word-break: break-word;
+}
+
+// 语言能力
+.languageList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.languageItem {
+  padding: 8px 14px;
+  background: $ink-light;
+  border-radius: 6px;
+  border-left: 3px solid $ink-primary;
+  font-size: 13px;
+  color: $text-gray;
+}
+
+// 奖项证书
+.awardsList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.awardItem {
+  padding: 10px 14px;
+  background: linear-gradient(135deg, $ink-light 0%, rgba(245, 235, 224, 0.3) 100%);
+  border-left: 3px solid $ink-accent;
+  border-radius: 4px;
+  font-size: 13px;
+  color: $text-gray;
+  line-height: 1.6;
+}
+
+.awardTitle {
+  font-weight: 600;
+  color: $ink-primary;
+  margin-bottom: 2px;
+}
+
+// 自定义块
+.customSection {
+  .customTitle {
+    font-size: 14px;
+    font-weight: 600;
+    color: $ink-primary;
+    margin-bottom: 8px;
+  }
+
+  .customContent {
+    color: $text-gray;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+}
+
+// 打印优化
+@media print {
+  .inkTemplate {
+    background: white;
+  }
+
+  .resumeContainer {
+    padding: 36px 32px;
+  }
+}

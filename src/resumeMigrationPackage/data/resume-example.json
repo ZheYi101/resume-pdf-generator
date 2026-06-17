@@ -1,0 +1,152 @@
+{
+  "resume": {
+    "meta": {
+      "templateName": "前端工程师简历",
+      "version": "1.0.0",
+      "createdAt": "2026-02-24"
+    },
+    "basic": {
+      "name": "张雨萌",
+      "age": 28,
+      "education": "本科",
+      "location": "深圳市南山区",
+      "photo": ""
+    },
+    "contact": {
+      "phone": "138-8888-9999",
+      "email": "zhangyumeng@example.com",
+      "github": {
+        "url": "https://github.com/zhangyumeng",
+        "description": "800+ Stars"
+      },
+      "blog": {
+        "url": "https://yumeng.dev",
+        "description": "技术博客"
+      }
+    },
+    "position": "高级前端开发工程师",
+    "summary": "5年前端开发经验，精通React生态系统和现代化前端工程实践。擅长构建高性能、可维护的Web应用，对用户体验和代码质量有极致追求。热爱开源，活跃的技术博客作者。",
+    "education": [
+      {
+        "school": "华中科技大学",
+        "degree": "本科",
+        "major": "软件工程",
+        "startDate": "2015.09",
+        "endDate": "2019.06",
+        "gpa": "3.8/4.0",
+        "description": "连续三年获得学业奖学金，主导学院官网前端重构项目，ACM竞赛华中赛区银奖"
+      }
+    ],
+    "experience": [
+      {
+        "company": "字节跳动",
+        "position": "高级前端开发工程师",
+        "startDate": "2021.07",
+        "endDate": "至今",
+        "description": [
+          "负责飞书文档前端团队核心功能开发",
+          "主导富文本编辑器性能优化，首屏加载时间减少60%，获得Q2季度最佳贡献奖",
+          "设计实现协同编辑冲突解决算法，支持100+用户同时在线编辑",
+          "建立组件库测试体系，单元测试覆盖率从30%提升至85%",
+          "指导3名初级工程师，推动团队代码规范和最佳实践落地"
+        ],
+        "technologies": ["React", "TypeScript", "WebSocket", "Redis"]
+      },
+      {
+        "company": "腾讯科技",
+        "position": "前端开发工程师",
+        "startDate": "2019.07",
+        "endDate": "2021.06",
+        "description": [
+          "企业微信团队，负责移动端H5开发",
+          "独立完成企业微信工作台3个核心模块重构，代码体积减少40%",
+          "开发自动化构建流水线，部署效率提升3倍",
+          "参与制定团队前端技术选型与架构设计规范"
+        ],
+        "technologies": ["Vue", "Webpack", "Node.js"]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Canvas在线编辑器",
+        "role": "核心开发者",
+        "startDate": "2023.06",
+        "endDate": "至今",
+        "description": [
+          "基于Canvas的高性能在线文档编辑器，支持富文本、图片、表格等多种元素",
+          "设计并实现分层渲染架构，支持10000+元素流畅渲染",
+          "实现增量更新机制，操作响应时间控制在16ms以内",
+          "集成AI能力，支持智能排版和内容生成",
+          "开源项目，GitHub获得800+ stars"
+        ],
+        "technologies": ["React", "TypeScript", "Canvas API", "WebRTC"],
+        "link": "https://github.com/smart-Yaya/canvas-editor"
+      },
+      {
+        "name": "组件库工程化方案",
+        "role": "技术负责人",
+        "startDate": "2022.03",
+        "endDate": "2022.12",
+        "description": [
+          "构建企业级组件库开发、测试、发布全流程工程化方案",
+          "搭建基于pnpm workspace的Monorepo架构",
+          "集成Storybook文档站点和视觉回归测试",
+          "实现自动化版本管理和NPM包发布",
+          "组件库被公司10+业务线采用"
+        ],
+        "technologies": ["Monorepo", "Vite", "Storybook", "Jest", "CI/CD"]
+      }
+    ],
+    "skills": {
+      "categories": [
+        {
+          "name": "前端框架",
+          "items": ["React", "Vue.js", "Next.js"]
+        },
+        {
+          "name": "编程语言",
+          "items": ["TypeScript", "JavaScript", "HTML/CSS"]
+        },
+        {
+          "name": "工程化工具",
+          "items": ["Webpack", "Vite", "Git", "Docker"]
+        },
+        {
+          "name": "测试框架",
+          "items": ["Jest", "Playwright", "Testing Library"]
+        }
+      ]
+    },
+    "awards": [
+      {
+        "name": "字节跳动Q2最佳贡献奖",
+        "date": "2023.06",
+        "description": "富文本编辑器性能优化项目",
+        "issuer": "字节跳动"
+      },
+      {
+        "name": "腾讯技术创新奖",
+        "date": "2020.12",
+        "description": "企业微信工作台架构优化",
+        "issuer": "腾讯科技"
+      }
+    ],
+    "certificates": [
+      {
+        "name": "AWS Certified Developer",
+        "issuer": "Amazon Web Services",
+        "date": "2022.08"
+      }
+    ],
+    "languages": [
+      {
+        "language": "中文",
+        "proficiency": "母语"
+      },
+      {
+        "language": "英语",
+        "proficiency": "CET-6，可流畅阅读技术文档"
+      }
+    ]
+  }
+}

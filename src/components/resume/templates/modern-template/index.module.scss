@@ -1,0 +1,262 @@
+.modernTemplate {
+  width: 794px;
+  background: white;
+}
+
+.resumeContainer {
+  width: 794px;
+  min-height: 1123px;
+  padding: 48px 56px;
+  background: white;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 头部 */
+.resumeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid #2563eb;
+}
+
+.headerLeft {
+  flex: 1;
+}
+
+.nameWrapper {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.name {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0;
+  color: #2563eb;
+}
+
+.position {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+  color: #64748b;
+}
+
+.basicInfo {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.photo {
+  width: 100px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #e2e8f0;
+}
+
+/* 联系方式 */
+.contactSection {
+  margin-bottom: 20px;
+}
+
+.contactItems {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  font-size: 14px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  .icon {
+    font-size: 14px;
+  }
+
+  a {
+    color: #2563eb;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+/* 章节 */
+.section {
+  margin-bottom: 24px;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e2e8f0;
+  color: #2563eb;
+}
+
+.summaryText {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  text-align: justify;
+}
+
+.diffModified {
+  color: #cf1322;
+  font-weight: 600;
+  background: rgba(255, 77, 79, 0.12);
+}
+
+.diffDeleted {
+  color: #8c8c8c;
+  text-decoration: line-through;
+  text-decoration-color: #bfbfbf;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* 条目块 */
+.itemBlock {
+  margin-bottom: 20px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.itemBlockCompact {
+  margin-bottom: 12px;
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.itemTitle {
+  font-size: 15px;
+  font-weight: 500;
+
+  strong {
+    font-weight: 600;
+  }
+}
+
+.separator {
+  margin: 0 6px;
+  color: #cbd5e1;
+}
+
+.itemDate {
+  font-size: 13px;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.itemDetail {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.itemList {
+  margin: 8px 0;
+  padding-left: 20px;
+  font-size: 14px;
+
+  li {
+    margin-bottom: 6px;
+    line-height: 1.7;
+  }
+}
+
+/* 技术标签 */
+.techTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.techTag {
+  padding: 4px 12px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 12px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+/* 技能 */
+.skillsCategories {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.skillCategory {
+  line-height: 1.8;
+}
+
+.skillsList {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* 证书 */
+.certificatesList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.certificateItem {
+  line-height: 1.6;
+}
+
+/* 语言 */
+.languagesList {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+}
+
+.languageItem {
+  line-height: 1.6;
+}
+
+/* 打印样式 */
+@media print {
+  .modernTemplate {
+    width: 210mm;
+    transform: none !important;
+  }
+
+  .resumeContainer {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 15mm;
+  }
+
+  .section {
+    page-break-inside: avoid;
+  }
+}
